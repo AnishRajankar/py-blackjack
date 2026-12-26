@@ -1,8 +1,5 @@
 # blackjack
 
-- **Name:** [Your Name]
-- **Registration Number:** [Your Registration Number]
-
 A two-player terminal Blackjack game written in Python. Both players are dealt two cards from a shuffled 4-deck shoe and take turns choosing whether to hit or stand until someone busts or both players compare totals. Includes a plain terminal-style browser demo powered by Pyodide (Python compiled to WebAssembly) for GitHub Pages.
 
 ## Features
